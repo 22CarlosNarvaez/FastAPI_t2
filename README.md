@@ -37,6 +37,10 @@ Los precios se presentan en pesos colombianos (COP).
 - [📸 Capturas](#-capturas)
 - [📄 Licencia](#-licencia)
 
+## LINK DE DESPLIEGUE
+
+https://fast-api-t2.vercel.app/
+
 ## ✨ Funcionalidades
 
 ### 🛍️ Tienda
